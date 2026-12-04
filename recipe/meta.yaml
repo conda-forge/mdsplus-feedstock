@@ -1,6 +1,6 @@
 {% set name = "mdsplus" %}
-{% set version = "7.160.3" %}
-{% set sha256 = "a696359482d3e8dcc0a90810dec2fe6460b897e9a0ee35cd416234d6ccd869db" %}
+{% set version = "7-160-7" %}
+{% set sha256 = "99c946ec7c9f96c3ec0238e60e055d00719156e7c208f37ed454b26cd6d803ea" %}
 
 package:
   name: {{ name|lower }}
@@ -16,7 +16,7 @@ source:
   #   - _include_pthread_port.h.patch  # [osx]
   #   - _include__mdsversion.h.in.patch  # [osx]
 build:
-  number: 1
+  number: 0
   skip: true  # [win]
 
 requirements:
